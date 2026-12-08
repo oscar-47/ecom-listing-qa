@@ -1,0 +1,20 @@
+{
+  "name": "shopix",
+  "owner": {
+    "name": "Shopix AI",
+    "url": "https://shopix-ai.company"
+  },
+  "metadata": {
+    "description": "Open-source ecommerce visual compliance & listing QA agent skills from Shopix AI.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ecom-listing-qa",
+      "source": "./",
+      "description": "Audit ecommerce product images against 26 global marketplace specs locally with zero API keys.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

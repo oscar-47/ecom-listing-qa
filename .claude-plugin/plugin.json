@@ -1,0 +1,23 @@
+{
+  "name": "ecom-listing-qa",
+  "version": "1.0.0",
+  "description": "Free, offline, zero-dependency Agent Skill & Python CLI to audit ecommerce product images and listing sets against 26 global marketplace specifications (Amazon, Shopify, TikTok Shop, Taobao, JD, Pinduoduo, Coupang, Rakuten, and more).",
+  "author": {
+    "name": "Shopix AI",
+    "url": "https://shopix-ai.company"
+  },
+  "homepage": "https://github.com/oscar-47/ecom-listing-qa",
+  "repository": "https://github.com/oscar-47/ecom-listing-qa",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "amazon",
+    "shopify",
+    "taobao",
+    "product-photography",
+    "image-qa",
+    "listing-audit",
+    "claude-skill",
+    "agent-skill"
+  ]
+}

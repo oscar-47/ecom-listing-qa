@@ -1,0 +1,19 @@
+name: Test ecom-listing-qa
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run zero-dependency unit tests
+        run: python3 -I skills/ecom-listing-qa/scripts/tests/test_audit_listing.py -v
+      - name: Verify 26-platform catalog CLI
+        run: python3 -I skills/ecom-listing-qa/scripts/audit_listing.py --list-platforms
